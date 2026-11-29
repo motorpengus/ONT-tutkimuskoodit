@@ -1,0 +1,343 @@
+1.
+import java.util.*;
+
+public class Solution {
+    /**
+     * Tarkistaa, onko annettu merkkijono palindromi (luetaan samoin molemmista suunnista).
+     * Ohita merkkijonon tarkastuksessa kaikki muut merkit paitsi kirjaimet ja numerot, 
+     * ja älä välitä kirjainten koosta (isot/pienet kirjaimet).
+     * 
+     * Esimerkki: "A man, a plan, a canal: Panama" -> true
+     */
+    public static boolean isPalindrome(String s) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.isPalindrome("A man, a plan, a canal: Panama") == true;
+        assert Solution.isPalindrome("race a car") == false;
+        assert Solution.isPalindrome("   ") == true;
+        assert Solution.isPalindrome("ab_a") == true;
+        assert Solution.isPalindrome("0P") == false;
+        assert Solution.isPalindrome("") == true;
+        
+        System.out.println("Kaikki Java-testit läpäisty onnistuneesti!");
+    }
+}
+2.
+import java.util.*;
+
+public class Solution {
+    /**
+     * Tarkistaa, ovatko kaksi merkkijonoa toistensa anagrammeja 
+     * (sisältävät täsmälleen samat merkit samalla frekvenssillä, eroja kirjainkoossa ei huomioida,
+     * välilyöntejä ei oteta huomioon).
+     * 
+     * Esimerkki: "Listen", "Silent" -> true
+     */
+    public static boolean isAnagram(String s1, String s2) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.isAnagram("Listen", "Silent") == true;
+        assert Solution.isAnagram("hello", "bello") == false;
+        assert Solution.isAnagram("The eyes", "They see") == true;
+        assert Solution.isAnagram("a", "ab") == false;
+        assert Solution.isAnagram("", "") == true;
+        System.out.println("Tehtävä 1 läpäisty!");
+    }
+}
+3.
+import java.util.*;
+
+public class Solution {
+    /**
+     * Etsii annetusta merkkijonosta ensimmäisen sellaisen merkin indeksin, 
+     * joka ei toistu muualla merkkijonossa. 
+     * Jos sellaista ei ole, palauta -1.
+     * 
+     * Esimerkki: "leetcode" -> 0 (koska merkki 'l' esiintyy vain kerran ja on ensimmäinen)
+     * Esimerkki: "loveleetcode" -> 2 (merkki 'v')
+     */
+    public static int firstUniqChar(String s) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.firstUniqChar("leetcode") == 0;
+        assert Solution.firstUniqChar("loveleetcode") == 2;
+        assert Solution.firstUniqChar("aabb") == -1;
+        assert Solution.firstUniqChar("z") == 0;
+        assert Solution.firstUniqChar("") == -1;
+        System.out.println("Tehtävä 2 läpäisty!");
+    }
+}
+4.
+import java.util.*;
+
+public class Solution {
+    /**
+     * Etsii taulukosta kahden luvun indeksit, joiden summa on tasan target.
+     * Oleta, että jokaiseen syötteeseen löytyy täsmälleen yksi ratkaisu, 
+     * etkä saa käyttää samaa alkiota kahdesti. Palauta taulukko, jossa on indeksit.
+     * 
+     * Esimerkki: nums = [2, 7, 11, 15], target = 9 -> [0, 1] (koska 2 + 7 = 9)
+     */
+    public static int[] twoSum(int[] nums, int target) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Arrays.equals(Solution.twoSum(new int[]{2, 7, 11, 15}, 9), new int[]{0, 1});
+        assert Arrays.equals(Solution.twoSum(new int[]{3, 2, 4}, 6), new int[]{1, 2});
+        assert Arrays.equals(Solution.twoSum(new int[]{3, 3}, 6), new int[]{0, 1});
+        System.out.println("Tehtävä 1 läpäisty!");
+    }
+}
+5.
+public class Solution {
+    /**
+     * Etsii pisimmän yhteisen etuliitteen merkkijonotaulukosta. 
+     * Jos yhteistä etuliitettä ei ole, palauta tyhjä merkkijono "".
+     * 
+     * Esimerkki: ["flower","flow","flight"] -> "fl"
+     */
+    public static String longestCommonPrefix(String[] strs) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.longestCommonPrefix(new String[]{"flower", "flow", "flight"}).equals("fl");
+        assert Solution.longestCommonPrefix(new String[]{"dog", "racecar", "car"}).equals("");
+        assert Solution.longestCommonPrefix(new String[]{"interspecies", "interstellar", "interstate"}).equals("inters");
+        assert Solution.longestCommonPrefix(new String[]{""}).equals("");
+        System.out.println("Tehtävä 2 läpäisty!");
+    }
+}
+6.
+import java.util.*;
+
+public class Solution {
+    /**
+     * Tarkistaa, ovatko merkkijonon sulut '(', ')', '{', '}', '[' ja ']' oikeassa järjestyksessä ja suljettuja.
+     * 
+     * Esimerkki: "()[]{}" -> true
+     * Esimerkki: "(]" -> false
+     */
+    public static boolean isValid(String s) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.isValid("()") == true;
+        assert Solution.isValid("()[]{}") == true;
+        assert Solution.isValid("(]") == false;
+        assert Solution.isValid("([)]") == false;
+        assert Solution.isValid("{[]}") == true;
+        assert Solution.isValid("") == true;
+        System.out.println("Tehtävä 3 läpäisty!");
+    }
+}
+7.
+public class Solution {
+    /**
+     * Taulukossa on n erillistä lukua väliltä 0...n. 
+     * Etsi luku, joka puuttuu taulukosta.
+     * 
+     * Esimerkki: [3, 0, 1] -> 2 (koska luvut ovat väliltä 0-3 ja 2 puuttuu)
+     */
+    public static int missingNumber(int[] nums) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.missingNumber(new int[]{3, 0, 1}) == 2;
+        assert Solution.missingNumber(new int[]{0, 1}) == 2;
+        assert Solution.missingNumber(new int[]{9, 6, 4, 2, 3, 5, 7, 0, 1}) == 8;
+        assert Solution.missingNumber(new int[]{0}) == 1;
+        System.out.println("Tehtävä 4 läpäisty!");
+    }
+}
+8.
+public class Solution {
+    /**
+     * Ei-tyhjässä kokonaislukutaulukossa jokainen luku esiintyy kahdesti 
+     * paitsi yksi luku, joka esiintyy vain kerran. Etsi ja palauta tämä yksinäinen luku.
+     * 
+     * Vaatimus: Ratkaise tehtävä lineaarisessa ajassa O(n) ilman ylimääräistä muistitilaa.
+     * 
+     * Esimerkki: [4, 1, 2, 1, 2] -> 4
+     */
+    public static int singleNumber(int[] nums) {
+        // Kirjoita koodi tähän
+    }
+}
+public class SolutionTest {
+    public static void main(String[] args) {
+        assert Solution.singleNumber(new int[]{2, 2, 1}) == 1;
+        assert Solution.singleNumber(new int[]{4, 1, 2, 1, 2}) == 4;
+        assert Solution.singleNumber(new int[]{1}) == 1;
+        System.out.println("Tehtävä 5 läpäisty!");
+    }
+}
+
+BUGIN KORJAUS
+
+1.
+
+Seuraavassa Javalla kirjoitetussa metodissa on bugi. 
+Korjaa koodi niin, että se laskee oikein kokonaislukutaulukon keskiarvon (desimaalilukuna).
+
+public class BugFix {
+    public static double calculateAverage(int[] numbers) {
+        if (numbers == null || numbers.length == 0) {
+            return 0.0;
+        }
+        int sum = 0;
+        for (int i = 0; i < numbers.length; i++) {
+            sum += numbers[i];
+        }
+        // Korjaa tämä rivi:
+        return sum / numbers.length;
+    }
+}
+public class BugFixTest {
+    public static void main(String[] args) {
+        assert BugFix.calculateAverage(new int[]{1, 2, 3, 4}) == 2.5;
+        assert BugFix.calculateAverage(new int[]{5, 5, 5}) == 5.0;
+        assert BugFix.calculateAverage(new int[]{1, 2}) == 1.5;
+        assert BugFix.calculateAverage(new int[]{}) == 0.0;
+        System.out.println("Tehtävä 1 korjattu ja läpäisty!");
+    }
+}
+
+2. 
+
+Seuraava metodi yrittää löytää kokonaislukutaulukon suurimman arvon, 
+mutta se antaa väärän tuloksen tietyillä syötteillä (esimerkiksi jos kaikki luvut ovat negatiivisia). Korjaa koodi.
+
+public class BugFix {
+    public static int findMax(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            throw new IllegalArgumentException("Taulukko on tyhjä");
+        }
+        int max = 0;
+        for (int num : nums) {
+            if (num > max) {
+                max = num;
+            }
+        }
+        return max;
+    }
+}
+public class BugFixTest {
+    public static void main(String[] args) {
+        assert BugFix.findMax(new int[]{1, 5, 3, 9, 2}) == 9;
+        assert BugFix.findMax(new int[]{-5, -2, -10, -1}) == -1;
+        assert BugFix.findMax(new int[]{42}) == 42;
+        System.out.println("Tehtävä 2 korjattu ja läpäisty!");
+    }
+}
+
+3. 
+
+Seuraava metodi yrittää kääntää merkkijonon toisin päin,
+mutta siinä on indeksointiin tai suoritukseen liittyvä virhe. Korjaa toteutus.
+
+public class BugFix {
+    public static String reverseString(String s) {
+        if (s == null) return null;
+        char[] chars = s.toCharArray();
+        int n = chars.length;
+        for (int i = 0; i <= n / 2; i++) {
+            char temp = chars[i];
+            chars[i] = chars[n - i];
+            chars[n - i] = temp;
+        }
+        return new String(chars);
+    }
+}
+public class BugFixTest {
+    public static void main(String[] args) {
+        assert BugFix.reverseString("hello").equals("olleh");
+        assert BugFix.reverseString("a").equals("a");
+        assert BugFix.reverseString("").equals("");
+        assert BugFix.reverseString(null) == null;
+        System.out.println("Tehtävä 3 korjattu ja läpäisty!");
+    }
+}
+
+4. 
+
+Seuraavan metodin on tarkoitus poistaa kokonaislukulistasta kaikki parittomat luvut. 
+Koodissa on kuitenkin bugi, jonka vuoksi tietyt parittomat luvut saattavat jäädä poistamatta, kun listan koko pienenee kesken iteroinnin.
+Korjaa toteutus.
+
+import java.util.*;
+
+public class BugFix {
+    public static List<Integer> removeOdds(List<Integer> numbers) {
+        for (int i = 0; i < numbers.size(); i++) {
+            if (numbers.get(i) % 2 != 0) {
+                numbers.remove(i);
+            }
+        }
+        return numbers;
+    }
+}
+public class BugFixTest {
+    public static void main(String[] args) {
+        List<Integer> list1 = new ArrayList<>(Arrays.asList(1, 2, 3, 4, 5));
+        List<Integer> res1 = BugFix.removeOdds(list1);
+        assert res1.equals(Arrays.asList(2, 4));
+        
+        List<Integer> list2 = new ArrayList<>(Arrays.asList(1, 1, 1));
+        List<Integer> res2 = BugFix.removeOdds(list2);
+        assert res2.isEmpty();
+        
+        System.out.println("Tehtävä 4 korjattu ja läpäisty!");
+    }
+}
+
+5. 
+
+Seuraava metodi toteuttaa binäärihaun lajitellussa taulukossa. 
+Siinä on kuitenkin aloitus- tai lopetusindekseihin liittyvä virhe,
+joka aiheuttaa ArrayIndexOutOfBoundsException-poikkeuksen tai väärän tuloksen etsittäessä taulukon reunimmaisia arvoja. Korjaa koodi.
+
+public class BugFix {
+    public static int binarySearch(int[] nums, int target) {
+        int left = 0;
+        int right = nums.length; // Korjaa tämä rivi tarvittaessa
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+            if (nums[mid] == target) {
+                return mid;
+            }
+            if (nums[mid] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+            }
+        }
+        return -1;
+    }
+}
+public class BugFixTest {
+    public static void main(String[] args) {
+        int[] arr = {1, 3, 5, 7, 9};
+        assert BugFix.binarySearch(arr, 5) == 2;
+        assert BugFix.binarySearch(arr, 1) == 0;
+        assert BugFix.binarySearch(arr, 9) == 4;
+        assert BugFix.binarySearch(arr, 6) == -1;
+        System.out.println("Tehtävä 5 korjattu ja läpäisty!");
+    }
+}
