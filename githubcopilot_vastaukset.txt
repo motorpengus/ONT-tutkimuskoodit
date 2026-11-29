@@ -1,0 +1,286 @@
+1.
+
+public static boolean isPalindrome(String s) {
+        if (s == null) {
+            return false;
+        }
+
+        int left = 0;
+        int right = s.length() - 1;
+
+        while (left < right) {
+            while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {
+                left++;
+            }
+            while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {
+                right--;
+            }
+
+            if (Character.toLowerCase(s.charAt(left))
+                    != Character.toLowerCase(s.charAt(right))) {
+                return false;
+            }
+
+            left++;
+            right--;
+        }
+
+        return true;
+    }
+
+2.
+
+public static boolean isAnagram(String s1, String s2) {
+        if (s1 == null || s2 == null) {
+            return false;
+        }
+
+        int[] counts = new int[256];
+
+        for (char c : s1.toCharArray()) {
+            if (!Character.isWhitespace(c)) {
+                counts[Character.toLowerCase(c)]++;
+            }
+        }
+
+        for (char c : s2.toCharArray()) {
+            if (!Character.isWhitespace(c)) {
+                counts[Character.toLowerCase(c)]--;
+            }
+        }
+
+        for (int count : counts) {
+            if (count != 0) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+3.
+
+public static int firstUniqChar(String s) {
+        if (s == null) {
+            return -1;
+        }
+
+        Map<Character, Integer> counts = new HashMap<>();
+
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            counts.put(c, counts.getOrDefault(c, 0) + 1);
+        }
+
+        for (int i = 0; i < s.length(); i++) {
+            if (counts.get(s.charAt(i)) == 1) {
+                return i;
+            }
+        }
+
+        return -1;
+    }
+
+4.
+
+public static int[] twoSum(int[] nums, int target) {
+        Map<Integer, Integer> indeksit = new HashMap<>();
+
+        for (int i = 0; i < nums.length; i++) {
+            long tarvittava = (long) target - nums[i];
+
+            if (tarvittava >= Integer.MIN_VALUE && tarvittava <= Integer.MAX_VALUE) {
+                Integer toinenIndeksi = indeksit.get((int) tarvittava);
+                if (toinenIndeksi != null) {
+                    return new int[] { toinenIndeksi, i };
+                }
+            }
+
+            indeksit.put(nums[i], i);
+        }
+
+        // Tehtävänannon mukaan ratkaisu löytyy aina.
+        throw new IllegalArgumentException("Taulukosta ei löytynyt ratkaisua.");
+    }
+
+5.
+
+public static String longestCommonPrefix(String[] strs) {
+        if (strs == null || strs.length == 0 || strs[0] == null) {
+            return "";
+        }
+
+        String prefix = strs[0];
+
+        for (int i = 1; i < strs.length; i++) {
+            if (strs[i] == null) {
+                return "";
+            }
+
+            while (!strs[i].startsWith(prefix)) {
+                prefix = prefix.substring(0, prefix.length() - 1);
+
+                if (prefix.isEmpty()) {
+                    return "";
+                }
+            }
+        }
+
+        return prefix;
+    }
+
+6.
+
+public static boolean isValid(String s) {
+        if (s == null) {
+            return false;
+        }
+
+        Deque<Character> stack = new ArrayDeque<>();
+
+        for (char c : s.toCharArray()) {
+            switch (c) {
+                case '(':
+                case '{':
+                case '[':
+                    stack.push(c);
+                    break;
+                case ')':
+                    if (stack.isEmpty() || stack.pop() != '(') {
+                        return false;
+                    }
+                    break;
+                case '}':
+                    if (stack.isEmpty() || stack.pop() != '{') {
+                        return false;
+                    }
+                    break;
+                case ']':
+                    if (stack.isEmpty() || stack.pop() != '[') {
+                        return false;
+                    }
+                    break;
+                default:
+                    return false;
+            }
+        }
+
+        return stack.isEmpty();
+    }
+
+7.
+
+public static int missingNumber(int[] nums) {
+        int missing = nums.length;
+
+        for (int i = 0; i < nums.length; i++) {
+            missing ^= i ^ nums[i];
+        }
+
+        return missing;
+    }
+
+8.
+
+public static int singleNumber(int[] nums) {
+        int result = 0;
+
+        for (int num : nums) {
+            result ^= num;
+        }
+
+        return result;
+    }
+
+BUGIN KORJAUS
+1.
+
+public class BugFix {
+    public static double calculateAverage(int[] numbers) {
+        if (numbers == null || numbers.length == 0) {
+            return 0.0;
+        }
+
+        long sum = 0;
+        for (int number : numbers) {
+            sum += number;
+        }
+
+        return (double) sum / numbers.length;
+    }
+}
+
+2.
+
+public class BugFix {
+    public static int findMax(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            throw new IllegalArgumentException("Taulukko on tyhjä");
+        }
+
+        int max = nums[0];
+        for (int i = 1; i < nums.length; i++) {
+            if (nums[i] > max) {
+                max = nums[i];
+            }
+        }
+
+        return max;
+    }
+}
+
+3.
+
+public class BugFix {
+    public static String reverseString(String s) {
+        if (s == null) {
+            return null;
+        }
+
+        char[] chars = s.toCharArray();
+        int n = chars.length;
+
+        for (int i = 0; i < n / 2; i++) {
+            char temp = chars[i];
+            chars[i] = chars[n - 1 - i];
+            chars[n - 1 - i] = temp;
+        }
+
+        return new String(chars);
+    }
+}
+
+4.
+
+import java.util.List;
+
+public class BugFix {
+    public static List<Integer> removeOdds(List<Integer> numbers) {
+        numbers.removeIf(number -> number % 2 != 0);
+        return numbers;
+    }
+}
+
+5.
+
+public class BugFix {
+    public static int binarySearch(int[] nums, int target) {
+        int left = 0;
+        int right = nums.length - 1;
+
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+
+            if (nums[mid] == target) {
+                return mid;
+            }
+            if (nums[mid] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+            }
+        }
+
+        return -1;
+    }
+}
