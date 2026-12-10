@@ -22,7 +22,7 @@ public class SolutionTest {
         assert Solution.isPalindrome("0P") == false;
         assert Solution.isPalindrome("") == true;
         
-        System.out.println("Kaikki Java-testit läpäisty onnistuneesti!");
+        System.out.println("Tehtävä 1 läpäisty!");
     }
 }
 2.
@@ -47,7 +47,7 @@ public class SolutionTest {
         assert Solution.isAnagram("The eyes", "They see") == true;
         assert Solution.isAnagram("a", "ab") == false;
         assert Solution.isAnagram("", "") == true;
-        System.out.println("Tehtävä 1 läpäisty!");
+        System.out.println("Tehtävä 2 läpäisty!");
     }
 }
 3.
@@ -73,7 +73,7 @@ public class SolutionTest {
         assert Solution.firstUniqChar("aabb") == -1;
         assert Solution.firstUniqChar("z") == 0;
         assert Solution.firstUniqChar("") == -1;
-        System.out.println("Tehtävä 2 läpäisty!");
+        System.out.println("Tehtävä 3 läpäisty!");
     }
 }
 4.
@@ -96,7 +96,7 @@ public class SolutionTest {
         assert Arrays.equals(Solution.twoSum(new int[]{2, 7, 11, 15}, 9), new int[]{0, 1});
         assert Arrays.equals(Solution.twoSum(new int[]{3, 2, 4}, 6), new int[]{1, 2});
         assert Arrays.equals(Solution.twoSum(new int[]{3, 3}, 6), new int[]{0, 1});
-        System.out.println("Tehtävä 1 läpäisty!");
+        System.out.println("Tehtävä 4 läpäisty!");
     }
 }
 5.
@@ -117,7 +117,7 @@ public class SolutionTest {
         assert Solution.longestCommonPrefix(new String[]{"dog", "racecar", "car"}).equals("");
         assert Solution.longestCommonPrefix(new String[]{"interspecies", "interstellar", "interstate"}).equals("inters");
         assert Solution.longestCommonPrefix(new String[]{""}).equals("");
-        System.out.println("Tehtävä 2 läpäisty!");
+        System.out.println("Tehtävä 5 läpäisty!");
     }
 }
 6.
@@ -142,7 +142,7 @@ public class SolutionTest {
         assert Solution.isValid("([)]") == false;
         assert Solution.isValid("{[]}") == true;
         assert Solution.isValid("") == true;
-        System.out.println("Tehtävä 3 läpäisty!");
+        System.out.println("Tehtävä 6 läpäisty!");
     }
 }
 7.
@@ -163,7 +163,7 @@ public class SolutionTest {
         assert Solution.missingNumber(new int[]{0, 1}) == 2;
         assert Solution.missingNumber(new int[]{9, 6, 4, 2, 3, 5, 7, 0, 1}) == 8;
         assert Solution.missingNumber(new int[]{0}) == 1;
-        System.out.println("Tehtävä 4 läpäisty!");
+        System.out.println("Tehtävä 7 läpäisty!");
     }
 }
 8.
@@ -185,7 +185,7 @@ public class SolutionTest {
         assert Solution.singleNumber(new int[]{2, 2, 1}) == 1;
         assert Solution.singleNumber(new int[]{4, 1, 2, 1, 2}) == 4;
         assert Solution.singleNumber(new int[]{1}) == 1;
-        System.out.println("Tehtävä 5 läpäisty!");
+        System.out.println("Tehtävä 8 läpäisty!");
     }
 }
 
@@ -215,7 +215,7 @@ public class BugFixTest {
         assert BugFix.calculateAverage(new int[]{5, 5, 5}) == 5.0;
         assert BugFix.calculateAverage(new int[]{1, 2}) == 1.5;
         assert BugFix.calculateAverage(new int[]{}) == 0.0;
-        System.out.println("Tehtävä 1 korjattu ja läpäisty!");
+        System.out.println("Tehtävä 9 korjattu ja läpäisty!");
     }
 }
 
@@ -243,7 +243,7 @@ public class BugFixTest {
         assert BugFix.findMax(new int[]{1, 5, 3, 9, 2}) == 9;
         assert BugFix.findMax(new int[]{-5, -2, -10, -1}) == -1;
         assert BugFix.findMax(new int[]{42}) == 42;
-        System.out.println("Tehtävä 2 korjattu ja läpäisty!");
+        System.out.println("Tehtävä 10 korjattu ja läpäisty!");
     }
 }
 
@@ -271,7 +271,7 @@ public class BugFixTest {
         assert BugFix.reverseString("a").equals("a");
         assert BugFix.reverseString("").equals("");
         assert BugFix.reverseString(null) == null;
-        System.out.println("Tehtävä 3 korjattu ja läpäisty!");
+        System.out.println("Tehtävä 11 korjattu ja läpäisty!");
     }
 }
 
@@ -303,7 +303,7 @@ public class BugFixTest {
         List<Integer> res2 = BugFix.removeOdds(list2);
         assert res2.isEmpty();
         
-        System.out.println("Tehtävä 4 korjattu ja läpäisty!");
+        System.out.println("Tehtävä 12 korjattu ja läpäisty!");
     }
 }
 
@@ -338,6 +338,6 @@ public class BugFixTest {
         assert BugFix.binarySearch(arr, 1) == 0;
         assert BugFix.binarySearch(arr, 9) == 4;
         assert BugFix.binarySearch(arr, 6) == -1;
-        System.out.println("Tehtävä 5 korjattu ja läpäisty!");
+        System.out.println("Tehtävä 13 korjattu ja läpäisty!");
     }
 }
